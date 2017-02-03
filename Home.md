@@ -1,4 +1,4 @@
-# WIP: nearly all the items below have no links yet.
+# WIP: nearly all the links below don't work yet.
 
 ### Included Mods
 
