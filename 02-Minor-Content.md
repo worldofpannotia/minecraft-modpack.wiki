@@ -1,8 +1,8 @@
 ## Minor Content (quality-of-life tweaks, UX improvements, recipes, etc)
 
-* /tank/null
-* Alex's Mobs
-* Allurement
+* [/tank/null](https://www.curseforge.com/minecraft/mc-mods/tank-null) - HUGE buckets
+* [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) - Lots of new mobs
+* [Allurement](https://www.curseforge.com/minecraft/mc-mods/allurement) - New enchants e.g. Alleviating, Reeling, Reforming, Shockwave, and Vengeance
 * AppleSkin
 * Archer's Paradox
 * Areas
