@@ -23,7 +23,6 @@
 * **Quick Draw** - Decreases the bow charge time, max level 5. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Ricochet** - Arrows bounce off walls and floors. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Shattering** - Arrows break glass. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
-* **Shields [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
 * **Teleportation** - Teleports to wherever the arrows land, won't teleport into lava or other unsafe places. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Torches** - Attempts to place a torch where the arrow lands, arrow is consumed. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Transposition** -  Swap places with the attacker. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
