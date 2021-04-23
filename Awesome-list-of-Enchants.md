@@ -9,16 +9,14 @@
 
 ## Bow only
 
-* **Angler's Bounty** - Provides a chance of catching extra items when fishing. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
+
 * **Back To the Chamber** - has a chance of returning arrows that strike an enemy back to the inventory, 20% chance per level up to 5 levels max, works with tipped arrows, conflicts with infinity and multishot. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Exploding** - Arrows explode on contact with a mob, does not destroy blocks. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
-* **Fishing Rods [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
 * **Harvesting** - Arrows will harvest any solid plants they come in contact with, this includes melons, pumpkins, and more. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Homing** - Arrows fired by this bow will track any mob with the exception of Enderman and most passive mobs. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Hunter's Bounty** - Provides a chance of additional drops from slain animals. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
 * **Phasing** - Arrows go through walls. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Piercing** - Arrow can pierce through several mobs. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
-* **Pilfering** - Steals armor from a hooked target. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
 * **Quick Draw** - Decreases the amount of time needed to fully draw a bow. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
 * **Quick Draw** - Decreases the bow charge time, max level 5. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Ricochet** - Arrows bounce off walls and floors. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
@@ -71,8 +69,10 @@
 
 ## Fishing rod
 
-* **Snatching** - pulls the armor off of whatever mob it hits. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
+* **Angler's Bounty** - Provides a chance of catching extra items when fishing. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
 * **Grappling** - If used on a block, launches the player, make sure to have fall protection. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
+* **Pilfering** - Steals armor from a hooked target. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
+* **Snatching** - pulls the armor off of whatever mob it hits. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 
 ## Armor: All
 * **Magic Protection** - Reduces damage taken from magical sources. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
