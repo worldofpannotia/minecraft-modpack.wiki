@@ -28,16 +28,16 @@
 * [Cookielicious](https://www.curseforge.com/minecraft/mc-mods/cookielicious) - addon mod to Neapolitan that adds more cookies
 * [Crafting Station](https://www.curseforge.com/minecraft/mc-mods/crafting-station) - adds the crafting station from tinker's with the ability to pick up nearby inventories
 * [Curio of Undying (Forge)](https://www.curseforge.com/minecraft/mc-mods/curio-of-undying) - a mod that uses the Curios API to add a new slot, the Charm slot, to the player inventory and allows the Totem of Undying to be placed into this slot
-* Curious Armor Stands
-* Curious Elytra (Forge)
-* Curious Shulker Boxes (Forge)
-* Customizable Elytra
-* Cycle Paintings
-* Dank Storage
-* Death Backup
-* DisenchantingForge
-* Dismount Entity
-* Dragon Drops Elytra
+* [Curious Armor Stands](https://www.curseforge.com/minecraft/mc-mods/curious-armor-stands) - allows armor stands to equip and display curios
+* [Curious Elytra (Forge)](https://www.curseforge.com/minecraft/mc-mods/curious-elytra) - allows the player to gain the benefits of the elytra without sacrificing an armor slot
+* [Curious Shulker Boxes (Forge)](https://www.curseforge.com/minecraft/mc-mods/curious-shulker-boxes) - allows the shulker boxes to be placed into this 'back' slot from curios
+* [Customizable Elytra](https://www.curseforge.com/minecraft/mc-mods/customizable-elytra) - allows Elytra to be dyed just like leather
+* [Cycle Paintings](https://www.curseforge.com/minecraft/mc-mods/cycle-paintings) - allows players to cycle through placed paintings by right-clicking them with another painting in their right hand
+* [Dank Storage](https://www.curseforge.com/minecraft/mc-mods/dank-storage) - new containers that function as both storage, and backpacks and so much more
+* [Death Backup](https://www.curseforge.com/minecraft/mc-mods/death-backup) - saves the inventory of a player right before their death to a file in the world folder
+* [DisenchantingForge](https://www.curseforge.com/minecraft/mc-mods/disenchantingforge) - adds a Disenchanter block that will let you disenchant enchanted items and transfer their enchantments onto books
+* [Dismount Entity](curseforge.com/minecraft/mc-mods/dismount-entity) - allows players to dismount mobs from boats and minecarts and other (modded) entities by crouch+right-clicking them
+* [Dragon Drops Elytra](https://www.curseforge.com/minecraft/mc-mods/dragon-drops-elytra) - makes the Ender Dragon drop an elytra on death at the player's location who did the final damage
 * Easy Elytra Takeoff
 * Enchanting Commands
 * Extended Bone Meal
