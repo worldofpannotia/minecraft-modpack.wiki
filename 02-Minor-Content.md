@@ -102,8 +102,8 @@
 * [Rain Be Gone Ritual](https://www.curseforge.com/minecraft/mc-mods/rain-be-gone-ritual) - Use cauldrons, a log and a flint & steel. Place the cauldrons (minimum 4, maximum 8) around the log and set the log on fire. After the ritual there will be a harmless explosion effect, the cauldrons will be filled with water and the rain will stop.
 * [Random Bone Meal Flowers](https://www.curseforge.com/minecraft/mc-mods/random-bone-meal-flowers) - randomizes the flowers spawned by bone meal, allowing all types to spawn everywhere
 * [Random Enchants](https://www.curseforge.com/minecraft/mc-mods/random-enchants) - collection of enchantments and curses
-* Random Village Names
-* Respawning Shulkers
+* [Random Village Names](https://www.curseforge.com/minecraft/mc-mods/random-village-names) - Gives all villages in the world a random name chosen from a preset list
+* [Respawning Shulkers](https://www.curseforge.com/minecraft/mc-mods/respawning-shulkers) -  shulker will respawn in its death location after 60 seconds
 * Sapience
 * Save My Stronghold! (Forge)
 * Scaffolding Drops Nearby
