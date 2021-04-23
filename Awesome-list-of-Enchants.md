@@ -3,6 +3,7 @@
 * **Eternal** - Items with this enchant no longer despawn due to time reasons. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Global Traveler** - Equipment with this enchantment will teleport dropped items/mob drops to a linked inventory, can be disabled by shift clicking.  [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Magnetic** - Equipment with this enchant will teleport mined blocks/mob drops into your inventory. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
+* **Reforming** - a gear enchantment that repairs durability very slowly over time [(Allurement)](https://www.curseforge.com/minecraft/mc-mods/allurement)
 * **Resistant** - Items with this enchantment are immune to almost all forms of damage including lava, cactus, fire, explosions, etc. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Solar** - Slowly repairs while outside. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Soulbound** - The item will remain with the owner after an untimely demise. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
@@ -52,6 +53,9 @@
 * **Vigilante** - Increases damage dealt to Illager mobs (and Ravagers). [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
 * **Vorpal** - Randomly performs powerful attacks and decapitations. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
 
+## Crossbow only
+* **Reeling** - Pulls mobs close upon arrow impact [(Allurement)](https://www.curseforge.com/minecraft/mc-mods/allurement)
+
 ## Tools only
 
 * **Equal Mine** - Every block above hardness 1 is mined at the same speed. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
@@ -75,7 +79,9 @@
 * **Snatching** - pulls the armor off of whatever mob it hits. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 
 ## Armor: All
+* **Alleviating** - Heals the player upon collection of experience [(Allurement)](https://www.curseforge.com/minecraft/mc-mods/allurement)
 * **Magic Protection** - Reduces damage taken from magical sources. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
+* **Vengeance** - Counts part of your incoming damage and applies it to your next attack [(Allurement)](https://www.curseforge.com/minecraft/mc-mods/allurement)
 
 ## Armor: Chestplate
 * **Deflect** - Arrows shot towards the wearer get vaporized, does not apply to player arrows  (Chestplate only). [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
@@ -89,6 +95,10 @@
 * **Air Affinity** - Removes the mining speed penalty when not on the ground. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
 * **Gourmand** - Food is more nourishing and satisfying when consumed. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
 * **Insight** - Increases experience gain when using the item. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
+
+## Armor: Boots
+
+* **Shockwave** - Creates a shockwave that damages nearby enemies based on how high you fall. [(Allurement)](https://www.curseforge.com/minecraft/mc-mods/allurement)
 
 ## Shields
 * **Bulwark** - Prevents the wielder from being knocked back. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
@@ -104,7 +114,6 @@
 * **Shadows** - Equipment seems to weaken in the light... [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 
 ## TODO
-* Allurement
 * Bow Infinity Fix
 * Vanilla config changte
 * Infinity Mending
