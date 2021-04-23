@@ -3,9 +3,9 @@
 * [/tank/null](https://www.curseforge.com/minecraft/mc-mods/tank-null) - HUGE buckets
 * [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) - Lots of new mobs
 * [Allurement](https://www.curseforge.com/minecraft/mc-mods/allurement) - New enchants e.g. Alleviating, Reeling, Reforming, Shockwave, and Vengeance
-* AppleSkin
-* Archer's Paradox
-* Areas
+* [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) - Shows saturation and food effects
+* [Archer's Paradox](https://www.curseforge.com/minecraft/mc-mods/archers-paradox) - adds a bunch of new arrows
+* [Areas](https://www.curseforge.com/minecraft/mc-mods/areas) - Named areas in the world
 * Backpacked
 * Backpacker
 * Bad Wither No Cookie - Reloaded
