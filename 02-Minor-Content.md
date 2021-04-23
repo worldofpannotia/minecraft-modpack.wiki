@@ -42,16 +42,29 @@
 * [Enchanting Commands](https://www.curseforge.com/minecraft/mc-mods/enchanting-commands) - allows for easy creation of enchanted items via commands with levels above the default limit
 * [Extended Bone Meal](https://www.curseforge.com/minecraft/mc-mods/extended-bone-meal) - Grow netherwart, cactus, vines and sugarcane with the use of bone meal. instant grow crops while holding the sneak button.
 * [Extra Boats](https://www.curseforge.com/minecraft/mc-mods/extra-boats) -  adds chest boat, furnace boat, large boat, and banner boats
-* FTB Chunks
-* Fast Leaf Decay
-* Finally Farmable Dyes
-* Fish In Planks
-* Fixed Anvil Repair Cost
-* Forgery
-* Glazed Symmetry
-* Global XP
-* Grass Seeds
-* Hand Over Your Items
+* [FTB Chunks](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks) - allows you to claim chunks to protect your blocks and more importantly to forceload them
+* [Fast Leaf Decay](https://www.curseforge.com/minecraft/mc-mods/fast-leaf-decay) - speeds up leaf decay after you cut down the wood in a tree
+* [Finally Farmable Dyes](https://www.curseforge.com/minecraft/mc-mods/finally-farmable-dyes) - flowers can now be crafted into seeds and grown as crops:
+  * Lily of the Valley
+  * Orange Tulip
+  * Allium
+  * Blue Orchid
+  * Dandelion
+  * Pink Tulip
+  * White Tulip
+  * Cornflower
+  * Wither Rose
+* [Fish In Planks](https://www.curseforge.com/minecraft/mc-mods/fish-in-planks) - adds 4 new blocks;
+  * Barrel of Cod
+  * Barrel of Salmon
+  * Barrel of Tropical Fish
+  * Barrel of Pufferfish
+* [Fixed Anvil Repair Cost](https://www.curseforge.com/minecraft/mc-mods/fixed-anvil-repair-cost) - set how many levels a repair should cost, forever
+* [Forgery](https://unascribed.com/fabrication/) - a large collection of vanilla tweaks and small features
+* [Glazed Symmetry](https://www.curseforge.com/minecraft/mc-mods/glazed-symmetry) - Convert different types of glazed terracotta on the stonecutter
+* [Global XP](https://www.curseforge.com/minecraft/mc-mods/global-xp) - adds an XP Block which allows for near infinite storage of experience which any players can access
+* [Grass Seeds](https://www.curseforge.com/minecraft/mc-mods/grass-seeds) - allows players to use normal seeds to transform dirt into grass by right clicking a dirt block
+* [Hand Over Your Items](https://www.curseforge.com/minecraft/mc-mods/hand-over-your-items) - crouch + right-click another player for them to give an item
 * Ice Prevents Crop Growth
 * Infinite Trading
 * Infinity Mending
