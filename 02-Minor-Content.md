@@ -65,11 +65,11 @@
 * [Global XP](https://www.curseforge.com/minecraft/mc-mods/global-xp) - adds an XP Block which allows for near infinite storage of experience which any players can access
 * [Grass Seeds](https://www.curseforge.com/minecraft/mc-mods/grass-seeds) - allows players to use normal seeds to transform dirt into grass by right clicking a dirt block
 * [Hand Over Your Items](https://www.curseforge.com/minecraft/mc-mods/hand-over-your-items) - crouch + right-click another player for them to give an item
-* Ice Prevents Crop Growth
-* Infinite Trading
-* Infinity Mending
-* Inspirations
-* Inventory Totem
+* [Ice Prevents Crop Growth](https://www.curseforge.com/minecraft/mc-mods/ice-prevents-crop-growth) - When an ice block is placed underneath any block with a crop, the crop will never mature to the next growth stage
+* [Infinite Trading](https://www.curseforge.com/minecraft/mc-mods/infinite-trading) - prevents villager trades from locking up
+* [Infinity Mending](https://www.curseforge.com/minecraft/mc-mods/infinitymending) - allows both enchantments to be put on the same book/item
+* [Inspirations](https://www.curseforge.com/minecraft/mc-mods/inspirations) -  interactive bookshelves, climbable ropes, carpets fitting stairs, and new types of redstone inputs
+* [Inventory Totem](https://www.curseforge.com/minecraft/mc-mods/inventory-totem) - makes the totem of undying effect work when the totem exists in the player's inventory
 * Jade 🔍
 * Jump Over Fences [Forge]
 * Just Enough Beacons
