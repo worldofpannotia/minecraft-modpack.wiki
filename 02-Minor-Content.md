@@ -80,28 +80,28 @@
 * [Just Player Heads](https://www.curseforge.com/minecraft/mc-mods/just-player-heads) - allows the collection of player heads via a command or death event
 * [KleeSlabs](https://www.curseforge.com/minecraft/mc-mods/kleeslabs) - allows you to break only one half of a double slab
 * [Leap](https://www.curseforge.com/minecraft/mc-mods/leap) - adds a new enchantment that allows you to double jump
-* More Charcoal
-* More Jellyfish
-* Move Boats
-* Move Minecarts
-* Name Tag Tweaks
-* Nature's Compass
-* Notes
-* Omega Mute
-* Open Loader
-* OpenBlocks Elevator
-* Ore Excavation
-* Pane In The Glass
-* Panorama
-* Paragliders
-* Peculiars
-* Performant
-* Personality
-* Placeable Blaze Rods
-* Quick Paths
-* Rain Be Gone Ritual
-* Random Bone Meal Flowers
-* Random Enchants
+* [More Charcoal](https://www.curseforge.com/minecraft/mc-mods/more-charcoal) - adds a few new forms of charcoal based on vanilla items that can be used as furnace fuel
+* [More Jellyfish](https://www.curseforge.com/minecraft/mc-mods/more-jellyfish) - adds a lot of new jellyfish
+* [Move Boats](https://www.curseforge.com/minecraft/mc-mods/move-boats) - allows players to easily move boats without breaking them by holding right click.
+* [Move Minecarts](https://www.curseforge.com/minecraft/mc-mods/move-minecarts) - allows players to easily pick up and move minecarts without breaking them by holding right click.
+* [Name Tag Tweaks](https://www.curseforge.com/minecraft/mc-mods/name-tag-tweaks) - craftable nametags that drop on death
+* [Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass) - allows you to search for a biome's location anywhere in the world and view information about it
+* [Notes](https://www.curseforge.com/minecraft/mc-mods/notes) - provides a fully functional in-game notepad. Default key: N
+* [Omega Mute](https://www.curseforge.com/minecraft/mc-mods/omega-mute) - allows you to mute/silence all Minecraft sounds while in-game or via a file
+* [Open Loader](https://www.curseforge.com/minecraft/mc-mods/open-loader) -  allows data packs and resource packs to be applied globally across all save files
+* [OpenBlocks Elevator](https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator/screenshots) - teleporting elevators
+* [Ore Excavation](https://www.curseforge.com/minecraft/mc-mods/ore-excavation) -  mine whole veins of ore, cut down whole trees or any other tool based action in one go
+* [Pane In The Glass](https://www.curseforge.com/minecraft/mc-mods/pane-in-the-glass) - provides glass panes aligned with the edge of blocks
+* [Panorama](https://www.curseforge.com/minecraft/mc-mods/panorama) - take panoramic screenshots into Minecraft. Default key: F4
+* [Paragliders](https://www.curseforge.com/minecraft/mc-mods/paragliders) - Breath-of-the-Wild-style paragliding action in Minecraft
+* [Peculiars](https://www.curseforge.com/minecraft/mc-mods/peculiars) - adds new foods for flavors
+* [Performant](https://www.curseforge.com/minecraft/mc-mods/performant) - hugely improves performance and blocklag
+* [Personality](https://www.curseforge.com/minecraft/mc-mods/personality) - keybinds for sitting and crawling, as well as an animation for climbing
+* [Placeable Blaze Rods](https://www.curseforge.com/minecraft/mc-mods/placeable-blaze-rods) - can now be placed anywhere in the world and emit light
+* [Quick Paths](https://www.curseforge.com/minecraft/mc-mods/quick-paths) - create long paths instantly by setting a start and end point
+* [Rain Be Gone Ritual](https://www.curseforge.com/minecraft/mc-mods/rain-be-gone-ritual) - Use cauldrons, a log and a flint & steel. Place the cauldrons (minimum 4, maximum 8) around the log and set the log on fire. After the ritual there will be a harmless explosion effect, the cauldrons will be filled with water and the rain will stop.
+* [Random Bone Meal Flowers](https://www.curseforge.com/minecraft/mc-mods/random-bone-meal-flowers) - randomizes the flowers spawned by bone meal, allowing all types to spawn everywhere
+* [Random Enchants](https://www.curseforge.com/minecraft/mc-mods/random-enchants) - collection of enchantments and curses
 * Random Village Names
 * Respawning Shulkers
 * Sapience
