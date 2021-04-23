@@ -70,16 +70,16 @@
 * [Infinity Mending](https://www.curseforge.com/minecraft/mc-mods/infinitymending) - allows both enchantments to be put on the same book/item
 * [Inspirations](https://www.curseforge.com/minecraft/mc-mods/inspirations) -  interactive bookshelves, climbable ropes, carpets fitting stairs, and new types of redstone inputs
 * [Inventory Totem](https://www.curseforge.com/minecraft/mc-mods/inventory-totem) - makes the totem of undying effect work when the totem exists in the player's inventory
-* Jade 🔍
-* Jump Over Fences [Forge]
-* Just Enough Beacons
-* Just Enough Items (JEI)
-* Just Enough Professions (JEP)
-* Just Enough Resources (JER)
-* Just Mob Heads
-* Just Player Heads
-* KleeSlabs
-* Leap
+* [Jade 🔍](https://www.curseforge.com/minecraft/mc-mods/jade) - HUD tweaks to see things like items in chests, jump stats, and entity growth
+* [Jump Over Fences (Forge)](https://www.curseforge.com/minecraft/mc-mods/jump-over-fences-forge) - When walls and fences hold you, fret not, now you can jump them!
+* [Just Enough Beacons](https://www.curseforge.com/minecraft/mc-mods/just-enough-beacons) - adds 3 new JEI categories, beacon blocks that show what is valid for usage with a beacon, beacon payments which shows what items are accepted as a payment by the beacon, and conduit bases which shows what blocks are valid for the conduit multiblock
+* [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) - an item and recipe viewing mod
+* [Just Enough Professions (JEP)](https://www.curseforge.com/minecraft/mc-mods/just-enough-professions-jep) - allows the user to determine which worktables are required for each villager profession
+* [Just Enough Resources (JER)](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer) - allows the user to see drops for mobs, chests, and ore distribution
+* [Just Mob Heads](https://www.curseforge.com/minecraft/mc-mods/just-mob-heads) -  adds a configurable chance for mobs to drop their head on death
+* [Just Player Heads](https://www.curseforge.com/minecraft/mc-mods/just-player-heads) - allows the collection of player heads via a command or death event
+* [KleeSlabs](https://www.curseforge.com/minecraft/mc-mods/kleeslabs) - allows you to break only one half of a double slab
+* [Leap](https://www.curseforge.com/minecraft/mc-mods/leap) - adds a new enchantment that allows you to double jump
 * More Charcoal
 * More Jellyfish
 * Move Boats
