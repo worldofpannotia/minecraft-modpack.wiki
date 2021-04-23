@@ -6,28 +6,28 @@
 * [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) - Shows saturation and food effects
 * [Archer's Paradox](https://www.curseforge.com/minecraft/mc-mods/archers-paradox) - adds a bunch of new arrows
 * [Areas](https://www.curseforge.com/minecraft/mc-mods/areas) - Named areas in the world
-* Backpacked
-* Backpacker
-* Bad Wither No Cookie - Reloaded
-* Baubley Heart Canisters
-* Bedspreads (Forge)
-* Berry Good
-* Better Beacon Placement
-* Better Biome Blend
-* Better Conduit Placement
-* Better Spawner Control
-* Bigger Sponge Absorption Radius
-* Bow Infinity Fix
-* Bundles Plus
-* Carry On
-* Charcoal Block
-* Chimes
-* Chunk-Pregenerator
-* Clumps
-* Conduits Prevent Drowned
-* Cookielicious
-* Crafting Station
-* Curio of Undying (Forge)
+* [Backpacked](https://www.curseforge.com/minecraft/mc-mods/backpacked) - Adds a backpack
+* [Backpacker](https://www.curseforge.com/minecraft/mc-mods/backpacker) - Bigger backpacks
+* [Bad Wither No Cookie - Reloaded](https://www.curseforge.com/minecraft/mc-mods/bad-wither-no-cookie-reloaded) -  silences these nasty world wide broadcast sounds from Wither, End Dragon, Thunderand etc
+* [Baubley Heart Canisters](https://www.curseforge.com/minecraft/mc-mods/baubley-heart-canisters) - Extra hearts through item drops
+* [Bedspreads (Forge)](https://www.curseforge.com/minecraft/mc-mods/bedspreads) - add banner patterns to beds
+* [Berry Good](https://www.mc-mod.com/berry-good-mod/) - makes berry seeds so you don't accidentally plant berries
+* [Better Beacon Placement](https://www.curseforge.com/minecraft/mc-mods/better-beacon-placement) -  allows player to easily place beacon bases by right-clicking the beacon with a mineral block
+* [Better Biome Blend](https://www.curseforge.com/minecraft/mc-mods/better-biome-blend) - replaces the biome color blending algorithm with a more efficient one
+* [Better Conduit Placement](https://www.curseforge.com/minecraft/mc-mods/better-conduit-placement) - allows the placement conduits in front of players, placing prismarine blocks by clicking the conduit and other tweaks
+* [Better Spawner Control](https://www.curseforge.com/minecraft/mc-mods/better-spawner-control) - disables mob spawners whenever they are surrounded by 5 torches
+* [Bigger Sponge Absorption Radius](https://www.curseforge.com/minecraft/mc-mods/bigger-sponge-absorption-radius) - extends the functionality of the sponge block
+* [Bow Infinity Fix](https://www.curseforge.com/minecraft/mc-mods/bow-infinity-fix) - Removes need to have an arrow in your inventory to use the Infinity I enchant on your bow
+* [Bundles Plus](https://www.curseforge.com/minecraft/mc-mods/bundles-plus) - add bundles and bundle behavior to shulker box
+* [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on) - allows players to pick up, carry, and place single block Tile Entities (such as Chests, Furnaces, Droppers, Spawners) using only their empty hands
+* [Charcoal Block](https://www.curseforge.com/minecraft/mc-mods/a-block-of-charcoal) - I mean, what do you think it does? Do I really need to explain myself?
+* [Chimes](https://www.curseforge.com/minecraft/mc-mods/chimes) - adds Chimes that produce relaxing ambient chiming sounds
+* [Chunk-Pregenerator](https://www.curseforge.com/minecraft/mc-mods/chunkpregenerator) - a tool that allows you to generate your World more efficiently
+* [Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps) - Clumps groups XP orbs together into a single entity to reduce lag
+* [Conduits Prevent Drowned](https://www.curseforge.com/minecraft/mc-mods/conduits-prevent-drowned) - disables drowned zombie spawns around the player when the conduit effect is active
+* [Cookielicious](https://www.curseforge.com/minecraft/mc-mods/cookielicious) - addon mod to Neapolitan that adds more cookies
+* [Crafting Station](https://www.curseforge.com/minecraft/mc-mods/crafting-station) - adds the crafting station from tinker's with the ability to pick up nearby inventories
+* [Curio of Undying (Forge)](https://www.curseforge.com/minecraft/mc-mods/curio-of-undying) - a mod that uses the Curios API to add a new slot, the Charm slot, to the player inventory and allows the Totem of Undying to be placed into this slot
 * Curious Armor Stands
 * Curious Elytra (Forge)
 * Curious Shulker Boxes (Forge)
