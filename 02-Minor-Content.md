@@ -38,10 +38,10 @@
 * [DisenchantingForge](https://www.curseforge.com/minecraft/mc-mods/disenchantingforge) - adds a Disenchanter block that will let you disenchant enchanted items and transfer their enchantments onto books
 * [Dismount Entity](curseforge.com/minecraft/mc-mods/dismount-entity) - allows players to dismount mobs from boats and minecarts and other (modded) entities by crouch+right-clicking them
 * [Dragon Drops Elytra](https://www.curseforge.com/minecraft/mc-mods/dragon-drops-elytra) - makes the Ender Dragon drop an elytra on death at the player's location who did the final damage
-* Easy Elytra Takeoff
-* Enchanting Commands
-* Extended Bone Meal
-* Extra Boats
+* [Easy Elytra Takeoff](https://www.curseforge.com/minecraft/mc-mods/easy-elytra-takeoff) - Just have the firework in your hand, click on an empty space and you'll fly off
+* [Enchanting Commands](https://www.curseforge.com/minecraft/mc-mods/enchanting-commands) - allows for easy creation of enchanted items via commands with levels above the default limit
+* [Extended Bone Meal](https://www.curseforge.com/minecraft/mc-mods/extended-bone-meal) - Grow netherwart, cactus, vines and sugarcane with the use of bone meal. instant grow crops while holding the sneak button.
+* [Extra Boats](https://www.curseforge.com/minecraft/mc-mods/extra-boats) -  adds chest boat, furnace boat, large boat, and banner boats
 * FTB Chunks
 * Fast Leaf Decay
 * Finally Farmable Dyes
