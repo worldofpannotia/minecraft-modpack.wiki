@@ -122,19 +122,39 @@
 * [Superflat World No Slimes](https://www.curseforge.com/minecraft/mc-mods/superflat-world-no-slimes) - Removes those pesky slimes when you're trying to be creative in a superflat world.
 * [SwingThroughGrass](https://www.curseforge.com/minecraft/mc-mods/swingthroughgrass) - Now you can hit mobs behind the grass!
 * [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control) - allows you to control what toasts show up in Minecraft
-* [Tool Belt](https://www.curseforge.com/minecraft/mc-mods/tool-belt) - Item swapping
-* Torchmaster
-* Trash Cans
-* Underwater Enchanting
-* Upsizer Mod [FORGE]
-* Vanilla Hammers [Forge]
-* Villager Names
-* Void Totem
+* [Tool Belt](https://www.curseforge.com/minecraft/mc-mods/tool-belt) - Swap tools in a toolbelt
+* [Torchmaster](https://www.curseforge.com/minecraft/mc-mods/torchmaster) - Adds a special torch which prevents mob spawning in a 64 block radius.
+* [Trash Cans](https://www.curseforge.com/minecraft/mc-mods/trash-cans) - Adds Trash Cans which can be used to void items and liquids. 
+* [Underwater Enchanting](https://www.curseforge.com/minecraft/mc-mods/underwater-enchanting) - allows the use of the enchantment table under water
+* [Upsizer Mod](https://www.curseforge.com/minecraft/mc-mods/upsizer-mod) - Increases the max stack size per slot of various Minecraft items in inventories (player, chests, dispensers, etc.)
+  * ender pearls: 64
+  * banners: 64
+  * eggs: 64
+  * armorstands: 6
+  * buckets: 64
+  * signs: 64
+  * honey bottles: 64
+  * snowballs: 64
+  * banner patterns: 16
+  * beds: 64
+  * minecarts: 64
+  * records: 64
+  * cakes: 64
+  * boats: 64
+  * writable books: 16
+  * saddles: 64
+  * potions: 4
+  * horse armor: 64
+  * stews: 64
+  * enchanted books: 64
+* [Vanilla Hammers](https://www.curseforge.com/minecraft/mc-mods/vanilla-hammers-forge) - a few hammers which can mine a 3x3 area
+* [Villager Names](https://www.curseforge.com/minecraft/mc-mods/villager-names) - gives all unnamed villagers a pre-defined name
+* [Void Totem](https://www.curseforge.com/minecraft/mc-mods/voidtotem) - Put it in your main/-offhand and you will be teleported back to the surface, when you fall in the void
 * [Wall-Jump](https://www.curseforge.com/minecraft/mc-mods/wall-jump) - adds wall jumping and double jumping to the game
-* Waystones
-* Windowlogging
-* Wither Skeleton Tweaks
-* Wool Pressure Plates
-* Wool Tweaks
-* Wrenchest
-* Zombie Villagers From Spawner
+* [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones) - Adds waystone blocks that the player can return to once they've been activated, either through a Warp Scroll, a rechargeable Warp Stone, or by using an existing waystone to hop from one to the other.
+* [Windowlogging](https://www.curseforge.com/minecraft/mc-mods/windowlogging) - adds the option to add glass panes to slabs and stairs
+* [Wither Skeleton Tweaks](https://www.curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks) - Adds a wither skull fragment, all skeleton spawns in the hell biome are changed to be wither skeletons, adds the immolation blade is also added, which will cause all skeletons to always drop wither skeleton skulls.
+* [Wool Pressure Plates](https://www.curseforge.com/minecraft/mc-mods/wool-pressure-plates) - adds pressure plates made out of every available colored wool
+* [Wool Tweaks](https://www.curseforge.com/minecraft/mc-mods/wool-tweaks) - Allows the dyeing of wool, beds and carpets
+* [Wrenchest](https://www.curseforge.com/minecraft/mc-mods/wrenchest) - connect and disconnect chests without having to break and place them again
+* [Zombie Villagers From Spawner](https://www.curseforge.com/minecraft/mc-mods/zombie-villagers-from-spawner) - adds ability for zombie spawners to spawn the villager variant
