@@ -112,17 +112,17 @@
 * [Scuba Gear](https://www.curseforge.com/minecraft/mc-mods/scuba-gear) - adds scuba gear that can be obtained from drowned near underwater ruins
 * [Seasonals](https://www.curseforge.com/minecraft/mc-mods/seasonals) - adds various foods, some with effects
 * [Shulker Drops Two](https://www.curseforge.com/minecraft/mc-mods/shulker-drops-two) - allows Shulkers to drop two or more shells
-* Shulker Enchantments (Forge)
-* Skinned Lanterns
-* Smaller Nether Portals
-* Snad - Back to the past
-* Softer Hay Bales
-* Step
-* Structured Crafting
-* Superflat World No Slimes
-* SwingThroughGrass
-* Toast Control
-* Tool Belt
+* [Shulker Enchantments (Forge)](https://www.curseforge.com/minecraft/mc-mods/shulker-enchantments) - adds the "Siphon" and "Refill" enchantments.
+* [Skinned Lanterns](https://www.curseforge.com/minecraft/mc-mods/skinned-lanterns) - skin lanters with colors, mob heads, and other interesting decorations
+* [Smaller Nether Portals](https://www.curseforge.com/minecraft/mc-mods/smaller-nether-portals) - allows the creation of smaller nether portals, specifically the sizes 1x2, 1x3 and 2x2
+* [Snad - Back to the past](https://www.curseforge.com/minecraft/mc-mods/snad-back-to-the-past) - Add Cactus, Sugar Cane and Bamboo to snad to make it grow faster
+* [Softer Hay Bales](https://www.curseforge.com/minecraft/mc-mods/softer-hay-bales) - Makes hay bales negate fall damage entirely, Assassin's Creed style.
+* [Step](https://www.curseforge.com/minecraft/mc-mods/step) - allows you to walk up entire blocks similar to horses
+* [Structured Crafting](https://www.curseforge.com/minecraft/mc-mods/structured-crafting) - Allows you to craft stuff in your world by determining the structure around this Structured Crafter. This block will try to craft every second on the condition that it has an active redstone signal.
+* [Superflat World No Slimes](https://www.curseforge.com/minecraft/mc-mods/superflat-world-no-slimes) - Removes those pesky slimes when you're trying to be creative in a superflat world.
+* [SwingThroughGrass](https://www.curseforge.com/minecraft/mc-mods/swingthroughgrass) - Now you can hit mobs behind the grass!
+* [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control) - allows you to control what toasts show up in Minecraft
+* [Tool Belt](https://www.curseforge.com/minecraft/mc-mods/tool-belt) - Item swapping
 * Torchmaster
 * Trash Cans
 * Underwater Enchanting
