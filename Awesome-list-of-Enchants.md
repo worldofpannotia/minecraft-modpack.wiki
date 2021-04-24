@@ -22,7 +22,7 @@
 * **Phasing** - Arrows go through walls. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Piercing** - Arrow can pierce through several mobs. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Power I-V** - Increases damage dealt by bow [(Vanilla)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
-* **Power Vi** - Same as above but better. Combine with ancient tome [(Quark)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
+* **Power VI** - Same as above but better. Combine with ancient tome [(Quark)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
 * **Punch I-II** Increases knockback dealt (enemies repel backwards) [(Vanilla)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
 * **Punch III** - Same as above but better. Combine with ancient tome [(Quark)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
 * **Quick Draw** - Decreases the amount of time needed to fully draw a bow. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
@@ -86,7 +86,7 @@
 * **Impaling VI** - Same as above but better. Combine with ancient tome [(Quark)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
 * **Loyalty I-III** - Returns your weapon when it is thrown like a spear [(Vanilla)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
 * **Loyalty IV** - Same as above but better. Combine with ancient tome [(Quark)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
-* **Riptide I-III** - Propels the player forward when enchanted item is thrown while in water or rain	67 [(Vanilla)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
+* **Riptide I-III** - Propels the player forward when enchanted item is thrown while in water or rain [(Vanilla)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
 * **Riptide IV* - Same as above but better. Combine with ancient tome [(Quark)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
 
 
@@ -102,11 +102,14 @@
 * **Momentum** - Mining speed increases for each consecutive block of the same one [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Obsidian Buster** - Mining speed increases by 100 when used on obsidian [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Randomness** - Blocks drop random items when mined, one item per level. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
-* **Refill** - (Shulker box only) Using an item or placing a block will use up the inventory of your shulker box instead of your main inventory. Basically, this refills your held stack of items or blocks..  [(Shulker Enchantments)](https://www.curseforge.com/minecraft/mc-mods/shulker-enchantments)
 * **Silk Touch** - Mines blocks themselves (fragile items) [(Vanilla)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
-* **Siphon** - (Shulker box only) Any item that you pick up will be immediately stored in your Shulker Box as long as that Shulker Box already has at least one item of the same type.  [(Shulker Enchantments)](https://www.curseforge.com/minecraft/mc-mods/shulker-enchantments)
 * **Stonebound** - Tool gains more mining speed at lower durability, but reduced damage. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 * **Stonelover** - Pickaxe has an 80% chance to restore 1 durability if mining stone (does not include cobblestone).  [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
+
+## Shulker Boxes
+
+* **Refill** - Using an item or placing a block will use up the inventory of your shulker box instead of your main inventory. Basically, this refills your held stack of items or blocks..  [(Shulker Enchantments)](https://www.curseforge.com/minecraft/mc-mods/shulker-enchantments)
+* **Siphon** - Any item that you pick up will be immediately stored in your Shulker Box as long as that Shulker Box already has at least one item of the same type.  [(Shulker Enchantments)](https://www.curseforge.com/minecraft/mc-mods/shulker-enchantments)
 
 ## Hoes 
 * **Excavating** - Harvests additional blocks in a radius. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
@@ -123,7 +126,7 @@
 * **Lure I-III** - Increases the rate of fish biting your hook	62 [(Vanilla)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
 * **Lure IV** - Same as above but better. Combine with ancient tome [(Quark)](https://www.digminecraft.com/lists/enchantment_list_pc.php)
 * **Pilfering** - Steals armor from a hooked target. [(Ensorcellation)](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
-* **Snatching** - pulls the armor off of whatever mob it hits. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
+* **Snatching** - Pulls the armor off of whatever mob it hits. [(Random Enchants)](https://www.curseforge.com/minecraft/mc-mods/random-enchants)
 
 ## Armor: All
 * **Alleviating** - Heals the player upon collection of experience [(Allurement)](https://www.curseforge.com/minecraft/mc-mods/allurement)
