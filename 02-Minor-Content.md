@@ -1,6 +1,7 @@
 ## Minor Content (quality-of-life tweaks, UX improvements, recipes, etc)
 
 * [/tank/null](https://www.curseforge.com/minecraft/mc-mods/tank-null) - HUGE buckets
+* [Additional Bars](https://www.curseforge.com/minecraft/mc-mods/additional-bars) - adds some more types of metal bars
 * [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) - Lots of new mobs
 * [Allurement](https://www.curseforge.com/minecraft/mc-mods/allurement) - New enchants e.g. Alleviating, Reeling, Reforming, Shockwave, and Vengeance
 * [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) - Shows saturation and food effects
@@ -21,6 +22,7 @@
 * [Bundles Plus](https://www.curseforge.com/minecraft/mc-mods/bundles-plus) - add bundles and bundle behavior to shulker box
 * [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on) - allows players to pick up, carry, and place single block Tile Entities (such as Chests, Furnaces, Droppers, Spawners) using only their empty hands
 * [Charcoal Block](https://www.curseforge.com/minecraft/mc-mods/a-block-of-charcoal) - I mean, what do you think it does? Do I really need to explain myself?
+* [Cherished Worlds](https://www.curseforge.com/minecraft/mc-mods/cherished-worlds) - lets you favorite a world so it stays at the top of your world list (client only)
 * [Chimes](https://www.curseforge.com/minecraft/mc-mods/chimes) - adds Chimes that produce relaxing ambient chiming sounds
 * [Chunk-Pregenerator](https://www.curseforge.com/minecraft/mc-mods/chunkpregenerator) - a tool that allows you to generate your World more efficiently
 * [Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps) - Clumps groups XP orbs together into a single entity to reduce lag
@@ -104,11 +106,12 @@
 * [Random Enchants](https://www.curseforge.com/minecraft/mc-mods/random-enchants) - collection of enchantments and curses
 * [Random Village Names](https://www.curseforge.com/minecraft/mc-mods/random-village-names) - Gives all villages in the world a random name chosen from a preset list
 * [Respawning Shulkers](https://www.curseforge.com/minecraft/mc-mods/respawning-shulkers) -  shulker will respawn in its death location after 60 seconds
-* Sapience
-* Save My Stronghold! (Forge)
-* Scaffolding Drops Nearby
-* Seasonals
-* Shulker Drops Two
+* [Sapience](https://www.curseforge.com/minecraft/mc-mods/sapience) - adds more behaviors to Piglins to better represent them as the unique sentient beings they are
+* [Save My Stronghold! (Forge)](https://www.curseforge.com/minecraft/mc-mods/save-my-stronghold) - adds measures to prevent strongholds from being damaged by all cave mods and most underground structure mods
+* [Scaffolding Drops Nearby](https://www.curseforge.com/minecraft/mc-mods/scaffolding-drops-nearby) - makes it so that when a player breaks a bottom scaffolding block, the chained blocks above it will drop at the first broken block's position.
+* [Scuba Gear](https://www.curseforge.com/minecraft/mc-mods/scuba-gear) - adds scuba gear that can be obtained from drowned near underwater ruins
+* [Seasonals](https://www.curseforge.com/minecraft/mc-mods/seasonals) - adds various foods, some with effects
+* [Shulker Drops Two](https://www.curseforge.com/minecraft/mc-mods/shulker-drops-two) - allows Shulkers to drop two or more shells
 * Shulker Enchantments (Forge)
 * Skinned Lanterns
 * Smaller Nether Portals
@@ -127,6 +130,7 @@
 * Vanilla Hammers [Forge]
 * Villager Names
 * Void Totem
+* [Wall-Jump](https://www.curseforge.com/minecraft/mc-mods/wall-jump) - adds wall jumping and double jumping to the game
 * Waystones
 * Windowlogging
 * Wither Skeleton Tweaks
