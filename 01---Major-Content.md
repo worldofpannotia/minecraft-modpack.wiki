@@ -6,6 +6,7 @@
 * [Autumnity](https://www.minecraftmods.com/autumnity/) - Autumn trees and biome
 * [Bayou Blues](https://docs.google.com/document/d/e/2PACX-1vTexG0qtaEV07dYhwysGSL5lGiA01-YHRBXtCCmkOdzNdmVs9U3SGraN27hvX0TOBD8lcsy6IQCwJts/pub) - New swamp like biome
 * [Better Badlands](https://docs.google.com/document/d/e/2PACX-1vQT6i1UJZIivV86z3nIhlvCw3tIVSDmKAOYAY5WhTlZYwzSvwsH0_JBHtDhwsotDVUbzfXXOEVTAIFd/pub) - New badland biome
+* [Building Gadgets](https://www.curseforge.com/minecraft/mc-mods/building-gadgets) - super-handy gadgets to help with building
 * [Buzzier Bees](https://www.kingminecraftmod.com/buzzier-bees-mod/) - Tweaks to bees
 * [Charm Reforged](https://svenhjol.github.io/Charm/vanillachanges) - Lots and lots of stuff
 * [Chiseled](https://www.curseforge.com/minecraft/mc-mods/chiseled) - Variations on block textures 
