@@ -20,7 +20,6 @@
 * [Bigger Sponge Absorption Radius](https://www.curseforge.com/minecraft/mc-mods/bigger-sponge-absorption-radius) - extends the functionality of the sponge block
 * [Bow Infinity Fix](https://www.curseforge.com/minecraft/mc-mods/bow-infinity-fix) - Removes need to have an arrow in your inventory to use the Infinity I enchant on your bow
 * [Bundles Plus](https://www.curseforge.com/minecraft/mc-mods/bundles-plus) - add bundles and bundle behavior to shulker box
-* [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on) - allows players to pick up, carry, and place single block Tile Entities (such as Chests, Furnaces, Droppers, Spawners) using only their empty hands
 * [Charcoal Block](https://www.curseforge.com/minecraft/mc-mods/a-block-of-charcoal) - I mean, what do you think it does? Do I really need to explain myself?
 * [Cherished Worlds](https://www.curseforge.com/minecraft/mc-mods/cherished-worlds) - lets you favorite a world so it stays at the top of your world list (client only)
 * [Chimes](https://www.curseforge.com/minecraft/mc-mods/chimes) - adds Chimes that produce relaxing ambient chiming sounds
@@ -84,8 +83,6 @@
 * [Leap](https://www.curseforge.com/minecraft/mc-mods/leap) - adds a new enchantment that allows you to double jump
 * [More Charcoal](https://www.curseforge.com/minecraft/mc-mods/more-charcoal) - adds a few new forms of charcoal based on vanilla items that can be used as furnace fuel
 * [More Jellyfish](https://www.curseforge.com/minecraft/mc-mods/more-jellyfish) - adds a lot of new jellyfish
-* [Move Boats](https://www.curseforge.com/minecraft/mc-mods/move-boats) - allows players to easily move boats without breaking them by holding right click.
-* [Move Minecarts](https://www.curseforge.com/minecraft/mc-mods/move-minecarts) - allows players to easily pick up and move minecarts without breaking them by holding right click.
 * [Name Tag Tweaks](https://www.curseforge.com/minecraft/mc-mods/name-tag-tweaks) - craftable nametags that drop on death
 * [Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass) - allows you to search for a biome's location anywhere in the world and view information about it
 * [Notes](https://www.curseforge.com/minecraft/mc-mods/notes) - provides a fully functional in-game notepad. Default key: N
@@ -124,6 +121,7 @@
 * [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control) - allows you to control what toasts show up in Minecraft
 * [Tool Belt](https://www.curseforge.com/minecraft/mc-mods/tool-belt) - Swap tools in a toolbelt
 * [Torchmaster](https://www.curseforge.com/minecraft/mc-mods/torchmaster) - Adds a special torch which prevents mob spawning in a 64 block radius.
+* [Towers of the Wild](https://www.curseforge.com/minecraft/mc-mods/towers-of-the-wild) - Breath of the Wild style towers
 * [Trash Cans](https://www.curseforge.com/minecraft/mc-mods/trash-cans) - Adds Trash Cans which can be used to void items and liquids. 
 * [Underwater Enchanting](https://www.curseforge.com/minecraft/mc-mods/underwater-enchanting) - allows the use of the enchantment table under water
 * [Upsizer Mod](https://www.curseforge.com/minecraft/mc-mods/upsizer-mod) - Increases the max stack size per slot of various Minecraft items in inventories (player, chests, dispensers, etc.)
@@ -157,4 +155,5 @@
 * [Wool Pressure Plates](https://www.curseforge.com/minecraft/mc-mods/wool-pressure-plates) - adds pressure plates made out of every available colored wool
 * [Wool Tweaks](https://www.curseforge.com/minecraft/mc-mods/wool-tweaks) - Allows the dyeing of wool, beds and carpets
 * [Wrenchest](https://www.curseforge.com/minecraft/mc-mods/wrenchest) - connect and disconnect chests without having to break and place them again
+* [YUNG's Better Strongholds](https://www.reddit.com/r/feedthebeast/comments/mn0wr5/yungs_better_strongholds_coming_soon/) - what it says on the tin
 * [Zombie Villagers From Spawner](https://www.curseforge.com/minecraft/mc-mods/zombie-villagers-from-spawner) - adds ability for zombie spawners to spawn the villager variant
