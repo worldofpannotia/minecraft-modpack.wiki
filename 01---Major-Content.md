@@ -31,6 +31,7 @@
 * [Iron Age Furniture](https://www.curseforge.com/minecraft/mc-mods/ironagefurniture) - Cool furnature
 * [Iron Chests](https://www.kingminecraftmod.com/iron-chests-mod/) - Upgraded chests
 * [Iron Furnaces](https://github.com/Qelifern/IronFurnaces/wiki) - Upgraded furnaces
+* [Iron Shulker Boxes](https://www.curseforge.com/minecraft/mc-mods/iron-shulker-boxes) - Upgraded shulker boxes
 * JEITweaker - Adds compatibility with CraftTweaker
 * [Jellyfishing](https://www.curseforge.com/minecraft/mc-mods/jellyfishing) - Adds strange clouds and various jellyfish
 * [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) - Map, minimap, and waypoints
