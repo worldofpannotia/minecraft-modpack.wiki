@@ -18,7 +18,6 @@
 * [Decorative Blocks](https://www.curseforge.com/minecraft/mc-mods/decorative-blocks) - Bonfire, Thatch, Brazier Rocky Dirt, and more
 * [Dungeons Plus](https://www.curseforge.com/minecraft/mc-mods/dungeons-plus) - Additional dungeons
 * [Ender Storage 1.8.+](https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-8) - Expanded and configurable ender chests
-* [Enhanced Mob Spawners](https://www.curseforge.com/minecraft/mc-mods/enhanced-mob-spawners) - Changes the way mob spawners work
 * [Enhanced Mushrooms](https://docs.google.com/document/d/e/2PACX-1vRlngFc2-7K5dy1bcypfP7VIuZtr457JkSkDE1S_2vLyX-Qcx5BrEljTNCbMTmPTgy80496jqG8nQUP/pub) - Building blocks from mushroom
 * [Ensorcellation](https://www.curseforge.com/minecraft/mc-mods/ensorcellation) - Additional enchants
 * [Environmental](https://www.curseforge.com/minecraft/mc-mods/environmental) - general overworld surface expansion
@@ -48,9 +47,11 @@
 * [Ornamental](https://www.curseforge.com/minecraft/mc-mods/ornamental) - Decorative blocks and golems
 * [Quark](https://quark.vazkii.net/) - so much stuff
 * [Quark Oddities](https://quark.vazkii.net/#features) - minor updates from quark
+* [Refined Storage](https://refinedmods.com/refined-storage/) - searchable storage (auto-crafting has been disabled)
+* [Refined Storage AddOn](https://refinedmods.com/refined-storage-addons/) - Wireless access
 * [Rings of Ascension (Forge)](https://www.curseforge.com/minecraft/mc-mods/rings-of-ascension) - Ring of flight, regen, hungerless, etc.
 * [Savage & Ravage](https://ftb.fandom.com/wiki/Savage_%26_Ravage) - Overhauls and improves Illagers and changes how Creepers work.
-* [Simple Storage Network](https://dlminecraft.com/mod/simple-storage-network-mod/)
+* [Simple Storage Network](https://dlminecraft.com/mod/simple-storage-network-mod/) - DEPRICATED
 * [Snow! Real Magic! ⛄](https://www.curseforge.com/minecraft/mc-mods/snow-real-magic) - new snow behaviors
 * [Storage Drawers](https://www.curseforge.com/Minecraft/mc-mods/storage-drawers) - chest alternative for storage automation
 * [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries) - decorations
